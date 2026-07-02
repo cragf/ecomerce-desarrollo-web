@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo completo de productos tecnológicos en Bucaneer.">
+  <meta name="author" content="Bucaneer">
+  <title>Productos - Bucaneer</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animaciones.css">
+
+  <link rel="icon" href="img/ui/favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="img/ui/favicon-16x16.png" sizes="16x16" type="image/png">
+</head>
+<body>
+
+  <!-- Barra superior -->
+  <div>
+    <p><small>🚚 Envío gratis en compras mayores a RD$5,000</small></p>
+  </div>
+
+  <header>
+    <div>
+      <figure>
+        <a href="index.html">
+          <img src="img/ui/logo.png" alt="Logo Bucaneer — Ir al inicio">
+        </a>
+      </figure>
+
+      <form action="productos.html" method="get" role="search">
+        <label for="busqueda">Buscar:</label>
+        <input
+          type="search"
+          id="busqueda"
+          name="q"
+          placeholder="Buscar productos..."
+          aria-label="Buscar productos"
+          list="sugerencias-busqueda"
+          autocomplete="on"
+        >
+        <datalist id="sugerencias-busqueda">
+          <option value="Laptop">
+          <option value="Smartphone">
+          <option value="Auriculares">
+          <option value="Mouse">
+          <option value="Teclado">
+          <option value="Monitor">
+          <option value="Tablet">
+          <option value="Cámara">
+        </datalist>
+        <button type="submit">Buscar</button>
+      </form>
+
+      <div>
+        <a href="carrito.html" aria-label="Ver carrito">🛒 Carrito</a>
+        <a href="404.html" aria-label="Mi cuenta">👤 Mi cuenta</a>
+      </div>
+    </div>
+
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="productos.html" aria-current="page">Productos</a></li>
+        <li><a href="productos.html">Ofertas</a></li>
+        <li><a href="productos.html">Novedades</a></li>
+        <li><a href="acerca.html">Blog</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Migas de pan -->
+    <nav aria-label="Ruta de navegación (breadcrumb)">
+      <ol>
+        <li><a href="index.html">Inicio</a></li>
+        <li>Productos</li>
+      </ol>
+    </nav>
+
+    <h1>Catálogo de Productos</h1>
+    <p>Mostrando <strong>12</strong> de <strong>48</strong> productos</p>
+
+    <div>
+
+      <!-- ==================== FILTROS SIDEBAR ==================== -->
+      <aside aria-labelledby="titulo-filtros">
+        <h2 id="titulo-filtros">Filtrar productos</h2>
+
+        <form action="productos.html" method="get" id="form-filtros">
+
+          <!-- Filtro por Categoría -->
+          <fieldset>
+            <legend>Categoría</legend>
+            <label><input type="checkbox" name="cat" value="laptops"> Laptops</label>
+            <label><input type="checkbox" name="cat" value="smartphones"> Smartphones</label>
+            <label><input type="checkbox" name="cat" value="audio"> Audio</label>
+            <label><input type="checkbox" name="cat" value="gaming"> Gaming</label>
+            <label><input type="checkbox" name="cat" value="accesorios"> Accesorios</label>
+            <label><input type="checkbox" name="cat" value="hogar"> Hogar Inteligente</label>
+          </fieldset>
+
+          <!-- Filtro por Precio -->
+          <fieldset>
+            <legend>Rango de precio</legend>
+            <label for="precio-min">Precio mínimo ($):</label>
+            <input
+              type="number"
+              id="precio-min"
+              name="precio_min"
+              min="0"
+              max="9999999"
+              step="1000"
+              placeholder="0"
+              aria-label="Precio mínimo"
+            >
+            <label for="precio-max">Precio máximo ($):</label>
+            <input
+              type="number"
+              id="precio-max"
+              name="precio_max"
+              min="0"
+              max="9999999"
+              step="1000"
+              placeholder="1.000.000"
+              aria-label="Precio máximo"
+            >
+            <label for="rango-precio">Máximo con deslizador:</label>
+            <input
+              type="range"
+              id="rango-precio"
+              name="precio_rango"
+              min="0"
+              max="2000000"
+              step="50000"
+              value="1000000"
+              aria-label="Seleccionar precio máximo con deslizador"
+            >
+          </fieldset>
+
+          <!-- Filtro por Marca -->
+          <fieldset>
+            <legend>Marca</legend>
+            <label for="select-marca">Seleccionar marca:</label>
+            <select id="select-marca" name="marca" aria-label="Filtrar por marca">
+              <optgroup label="Móviles">
+                <option value="">Todas las marcas</option>
+                <option value="apple">Apple</option>
+                <option value="samsung">Samsung</option>
+                <option value="xiaomi">Xiaomi</option>
+                <option value="motorola">Motorola</option>
+              </optgroup>
+              <optgroup label="Computadores">
+                <option value="lenovo">Lenovo</option>
+                <option value="hp">HP</option>
+                <option value="dell">Dell</option>
+                <option value="asus">ASUS</option>
+              </optgroup>
+              <optgroup label="Periféricos">
+                <option value="logitech">Logitech</option>
+                <option value="razer">Razer</option>
+                <option value="corsair">Corsair</option>
+              </optgroup>
+            </select>
+          </fieldset>
+
+          <!-- Filtro por Color -->
+          <fieldset>
+            <legend>Color</legend>
+            <label><input type="radio" name="color" value=""> Todos</label>
+            <label><input type="radio" name="color" value="negro"> Negro</label>
+            <label><input type="radio" name="color" value="blanco"> Blanco</label>
+            <label><input type="radio" name="color" value="plateado"> Plateado</label>
+            <label><input type="radio" name="color" value="azul"> Azul</label>
+            <label><input type="radio" name="color" value="rojo"> Rojo</label>
+          </fieldset>
+
+          <!-- Filtro por disponibilidad -->
+          <fieldset>
+            <legend>Disponibilidad</legend>
+            <label><input type="checkbox" name="disponibilidad" value="en_stock"> Solo en stock</label>
+            <label><input type="checkbox" name="disponibilidad" value="oferta"> Solo en oferta</label>
+          </fieldset>
+
+          <!-- Ordenar por -->
+          <fieldset>
+            <legend>Ordenar por</legend>
+            <label for="ordenar">Ordenar:</label>
+            <select id="ordenar" name="orden" aria-label="Ordenar productos por">
+              <option value="relevancia">Relevancia</option>
+              <option value="precio_asc">Precio: menor a mayor</option>
+              <option value="precio_desc">Precio: mayor a menor</option>
+              <option value="nombre">Nombre A-Z</option>
+              <option value="calificacion">Mejor calificación</option>
+              <option value="nuevo">Más nuevos</option>
+            </select>
+          </fieldset>
+
+          <button type="submit">Aplicar filtros</button>
+          <button type="reset">Limpiar filtros</button>
+        </form>
+      </aside>
+
+      <!-- ==================== LISTADO DE PRODUCTOS ==================== -->
+      <section aria-labelledby="titulo-listado">
+        <h2 id="titulo-listado">Resultados</h2>
+
+        <!-- Producto 1 -->
+        <article>
+          <header>
+            <mark>NUEVO</mark>
+            <figure>
+              <img src="img/productos/macbook-air.jpg" alt="Apple MacBook Air M2 en color plateado" width="180" height="180">
+            </figure>
+            <h3><a href="producto.html">Apple MacBook Air M2</a></h3>
+          </header>
+          <p>Chip M2, 8GB RAM, SSD 256GB, pantalla Liquid Retina 13.6". El portátil más delgado de Apple.</p>
+          <p>Precio: <strong>RD$76,800</strong></p>
+          <p>⭐⭐⭐⭐⭐ <small>(312 reseñas)</small></p>
+          <p>Disponibilidad: <ins>En stock</ins></p>
+          <footer>
+            <a href="producto.html">Ver detalle</a>
+            <button type="button" data-id="9" aria-label="Agregar MacBook Air M2 al carrito">🛒 Agregar</button>
+          </footer>
+        </article>
+
+        <!-- Producto 2 -->
+        <article>
+          <header>
+            <figure>
+              <img src="img/productos/iphone-15.jpg" alt="iPhone 15 en color negro" width="180" height="180">
+            </figure>
+            <h3><a href="producto.html">iPhone 15 128GB</a></h3>
+          </header>
+          <p>Chip A16 Bionic, cámara principal 48MP, Dynamic Island y USB-C. El iPhone más avanzado.</p>
+          <p>Precio: <strong>RD$53,200</strong> <del>$999.990</del><br><mark>10% OFF</mark></p>
+          <p>⭐⭐⭐⭐⭐ <small>(521 reseñas)</small></p>
+          <p>Disponibilidad: <ins>En stock</ins></p>
+          <footer>
+            <a href="producto.html">Ver detalle</a>
+            <button type="button" data-id="10" aria-label="Agregar iPhone 15 al carrito">🛒 Agregar</button>
+          </footer>
+        </article>
+
+        <!-- Producto 3 -->
+        <article>
+          <header>
+            <figure>
+              <img src="img/productos/galaxy-s24.jpg" alt="Samsung Galaxy S24 Ultra en color titanio" width="180" height="180">
+            </figure>
+            <h3><a href="producto.html">Samsung Galaxy S24 Ultra</a></h3>
+          </header>
+          <p>Pantalla Dynamic AMOLED 6.8", cámara 200MP, S Pen integrado y batería de 5000mAh.</p>
+          <p>Precio: <strong>RD$70,900</strong></p>
+          <p>⭐⭐⭐⭐☆ <small>(183 reseñas)</small></p>
+          <p>Disponibilidad: <ins>En stock</ins></p>
+          <footer>
+            <a href="producto.html">Ver detalle</a>
+            <button type="button" data-id="11" aria-label="Agregar Galaxy S24 Ultra al carrito">🛒 Agregar</button>
+          </footer>
+        </article>
+
+        <!-- Producto 4 -->
+        <article>
+          <header>
+            <mark>OFERTA</mark>
+            <figure>
+              <img src="img/productos/dell-xps.jpg" alt="Dell XPS 15 laptop en color negro" width="180" height="180">
+            </figure>
+            <h3><a href="producto.html">Dell XPS 15</a></h3>
+          </header>
+          <p>Intel Core i7-13700H, 16GB RAM, SSD 512GB, pantalla OLED 3.5K. Para creadores de contenido.</p>
+          <p>Precio: <strong>RD$100,500</strong> <del>RD$118,200</del><br><mark>15% OFF</mark></p>
+          <p>⭐⭐⭐⭐☆ <small>(97 reseñas)</small></p>
+          <p>Disponibilidad: <ins>En stock</ins></p>
+          <footer>
+            <a href="producto.html">Ver detalle</a>
+            <button type="button" data-id="12" aria-label="Agregar Dell XPS 15 al carrito">🛒 Agregar</button>
+          </footer>
+        </article>
+
+        <!-- Producto 5 -->
+        <article>
+          <header>
+            <figure>
+              <img src="img/productos/airpods-pro.jpg" alt="Apple AirPods Pro 2da generación con estuche MagSafe" width="180" height="180">
+            </figure>
+            <h3><a href="producto.html">AirPods Pro (2da Gen)</a></h3>
+          </header>
+          <p>Cancelación activa de ruido, modo de transparencia adaptable, audio espacial personalizado.</p>
+          <p>Precio: <strong>RD$17,700</strong></p>
+          <p>⭐⭐⭐⭐⭐ <small>(447 reseñas)</small></p>
+          <p>Disponibilidad: <ins>En stock</ins></p>
+          <footer>
+            <a href="producto.html">Ver detalle</a>
+            <button type="button" data-id="13" aria-label="Agregar AirPods Pro al carrito">🛒 Agregar</button>
+          </footer>
+        </article>
+
+        <!-- Producto 6 -->
+        <article>
+          <header>
+            <figure>
+              <img src="img/productos/rtx-4070.jpg" alt="Tarjeta de video ASUS RTX 4070 SUPER" width="180" height="180">
+            </figure>
+            <h3><a href="producto.html">ASUS RTX 4070 SUPER</a></h3>
+          </header>
+          <p>12GB GDDR6X, soporte Ray Tracing, DLSS 3 y conectividad triple DisplayPort + HDMI 2.1.</p>
+          <p>Precio: <strong>RD$50,200</strong></p>
+          <p>⭐⭐⭐⭐⭐ <small>(65 reseñas)</small></p>
+          <p>Disponibilidad: <ins>En stock</ins></p>
+          <footer>
+            <a href="producto.html">Ver detalle</a>
+            <button type="button" data-id="14" aria-label="Agregar RTX 4070 SUPER al carrito">🛒 Agregar</button>
+          </footer>
+        </article>
+
+        <!-- Producto 7 -->
+        <article>
+          <header>
+            <figure>
+              <img src="img/productos/monitor-lg.jpg" alt="Monitor LG UltraGear 27 pulgadas QHD 165Hz" width="180" height="180">
+            </figure>
+            <h3><a href="producto.html">LG UltraGear 27" QHD</a></h3>
+          </header>
+          <p>Panel IPS 2560x1440, 165Hz, 1ms GTG, G-Sync Compatible y HDR10. Perfecto para gaming.</p>
+          <p>Precio: <strong>RD$29,500</strong></p>
+          <p>⭐⭐⭐⭐☆ <small>(78 reseñas)</small></p>
+          <p>Disponibilidad: <ins>En stock</ins></p>
+          <footer>
+            <a href="producto.html">Ver detalle</a>
+            <button type="button" data-id="15" aria-label="Agregar monitor LG UltraGear al carrito">🛒 Agregar</button>
+          </footer>
+        </article>
+
+        <!-- Producto 8 -->
+        <article>
+          <header>
+            <mark>AGOTADO</mark>
+            <figure>
+              <img src="img/productos/ps5.jpg" alt="Sony PlayStation 5 consola digital" width="180" height="180">
+            </figure>
+            <h3><a href="producto.html">Sony PlayStation 5</a></h3>
+          </header>
+          <p>CPU AMD Zen 2 8 núcleos, GPU RDNA 2, SSD ultra-rápido 825GB y soporte 4K a 120fps.</p>
+          <p>Precio: <strong>RD$41,500</strong></p>
+          <p>⭐⭐⭐⭐⭐ <small>(892 reseñas)</small></p>
+          <p>Disponibilidad: <del>Agotado</del></p>
+          <footer>
+            <a href="producto.html">Ver detalle</a>
+            <button type="button" disabled aria-disabled="true" aria-label="PlayStation 5 no disponible">Sin stock</button>
+          </footer>
+        </article>
+
+        <!-- Paginación -->
+        <nav aria-label="Paginación de productos">
+          <ol>
+            <li><a href="?page=1" aria-current="page" aria-label="Página 1, actual">1</a></li>
+            <li><a href="?page=2" aria-label="Ir a página 2">2</a></li>
+            <li><a href="?page=3" aria-label="Ir a página 3">3</a></li>
+            <li><a href="?page=4" aria-label="Ir a página 4">4</a></li>
+            <li><a href="?page=2" aria-label="Siguiente página">Siguiente &rsaquo;</a></li>
+          </ol>
+        </nav>
+
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <address>
+      <strong>Bucaneer</strong> |
+      <a href="tel:+18090001111">809-000-1111</a> |
+      <a href="mailto:gagglecorp@nah.com">gagglecorp@nah.com</a>
+    </address>
+    <p><small>&copy; 2025 Bucaneer. Todos los derechos reservados.</small></p>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+  <script type="module" src="js/productos.js"></script>
+</body>
+</html>
