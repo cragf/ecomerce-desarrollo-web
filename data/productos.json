@@ -1,5 +1,5 @@
 [
-  {
+{
     "id": 1,
     "nombre": "Samsung Galaxy A54 5G",
     "precio": 29500,
@@ -7,8 +7,8 @@
     "marca": "Samsung",
     "stock": 10,
     "imagen": "img/productos/galaxy-a54.jpg"
-  },
-  {
+},
+{
     "id": 2,
     "nombre": "Lenovo IdeaPad 3",
     "precio": 41500,
@@ -16,8 +16,8 @@
     "marca": "Lenovo",
     "stock": 8,
     "imagen": "img/productos/lenovo-ideapad.jpg"
-  },
-  {
+},
+{
     "id": 3,
     "nombre": "Sony WH-CH720N",
     "precio": 11800,
@@ -25,8 +25,8 @@
     "marca": "Sony",
     "stock": 15,
     "imagen": "img/productos/sony-auriculares.jpg"
-  },
-  {
+},
+{
     "id": 4,
     "nombre": "Xiaomi Watch 2",
     "precio": 9500,
@@ -34,8 +34,8 @@
     "marca": "Xiaomi",
     "stock": 12,
     "imagen": "img/productos/xiaomi-watch.jpg"
-  },
-  {
+},
+{
     "id": 5,
     "nombre": "Control Xbox Series X|S",
     "precio": 4400,
@@ -43,8 +43,8 @@
     "marca": "Microsoft",
     "stock": 0,
     "imagen": "img/productos/xbox-control.jpg"
-  },
-  {
+},
+{
     "id": 6,
     "nombre": "Echo Dot (5ta Gen)",
     "precio": 2900,
@@ -52,8 +52,8 @@
     "marca": "Amazon",
     "stock": 20,
     "imagen": "img/productos/echo-dot.jpg"
-  },
-  {
+},
+{
     "id": 7,
     "nombre": "Apple iPad Air (5ta Gen)",
     "precio": 53200,
@@ -61,8 +61,8 @@
     "marca": "Apple",
     "stock": 6,
     "imagen": "img/productos/ipad-air.jpg"
-  },
-  {
+},
+{
     "id": 8,
     "nombre": "Logitech MX Master 3S",
     "precio": 7700,
@@ -70,8 +70,8 @@
     "marca": "Logitech",
     "stock": 14,
     "imagen": "img/productos/logitech-mouse.jpg"
-  },
-  {
+},
+{
     "id": 9,
     "nombre": "Apple MacBook Air M2",
     "precio": 76800,
@@ -79,8 +79,8 @@
     "marca": "Apple",
     "stock": 5,
     "imagen": "img/productos/macbook-air.jpg"
-  },
-  {
+},
+{
     "id": 10,
     "nombre": "iPhone 15 128GB",
     "precio": 53200,
@@ -88,8 +88,8 @@
     "marca": "Apple",
     "stock": 7,
     "imagen": "img/productos/iphone-15.jpg"
-  },
-  {
+},
+{
     "id": 11,
     "nombre": "Samsung Galaxy S24 Ultra",
     "precio": 70900,
@@ -97,8 +97,8 @@
     "marca": "Samsung",
     "stock": 4,
     "imagen": "img/productos/galaxy-s24.jpg"
-  },
-  {
+},
+{
     "id": 12,
     "nombre": "Dell XPS 15",
     "precio": 100500,
@@ -106,8 +106,8 @@
     "marca": "Dell",
     "stock": 3,
     "imagen": "img/productos/dell-xps.jpg"
-  },
-  {
+},
+{
     "id": 13,
     "nombre": "AirPods Pro (2da Gen)",
     "precio": 17700,
@@ -115,8 +115,8 @@
     "marca": "Apple",
     "stock": 9,
     "imagen": "img/productos/airpods-pro.jpg"
-  },
-  {
+},
+{
     "id": 14,
     "nombre": "ASUS RTX 4070 SUPER",
     "precio": 50200,
@@ -124,8 +124,8 @@
     "marca": "ASUS",
     "stock": 6,
     "imagen": "img/productos/rtx-4070.jpg"
-  },
-  {
+},
+{
     "id": 15,
     "nombre": "LG UltraGear 27\" QHD",
     "precio": 29500,
@@ -133,8 +133,8 @@
     "marca": "LG",
     "stock": 8,
     "imagen": "img/productos/monitor-lg.jpg"
-  },
-  {
+},
+{
     "id": 16,
     "nombre": "Sony PlayStation 5",
     "precio": 41500,
@@ -142,5 +142,5 @@
     "marca": "Sony",
     "stock": 0,
     "imagen": "img/productos/ps5.jpg"
-  }
+}
 ]
