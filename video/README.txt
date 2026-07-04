@@ -3,8 +3,8 @@ TechStore Online — Carpeta de Video
 
 Archivos de video requeridos por el proyecto:
 
-  macbook-air-m2.mp4    — Video de presentación del MacBook Air M2
-  macbook-air-m2.webm   — Mismo video en formato WebM (compatibilidad cruzada)
+  promo-piedrafilosofal.mp4    — Video de presentación del MacBook Air M2
+  promo-piedrafilosofal.webm   — Mismo video en formato WebM (compatibilidad cruzada)
   subtitulos-es.vtt     — Subtítulos en español (formato WebVTT)
 
 Cómo agregar los archivos:
@@ -24,7 +24,7 @@ Formato del archivo de subtítulos (.vtt):
 
 Formatos soportados por HTML5:
   <video controls>
-    <source src="video/macbook-air-m2.mp4" type="video/mp4">
-    <source src="video/macbook-air-m2.webm" type="video/webm">
+    <source src="video/promo-piedrafilosofal.mp4" type="video/mp4">
+    <source src="video/promo-piedrafilosofal.webm" type="video/webm">
     <track kind="subtitles" src="video/subtitulos-es.vtt" srclang="es">
   </video>

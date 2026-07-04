@@ -93,11 +93,20 @@ to {
 3. APARICIÓN GRADUAL DE TARJETAS DE PRODUCTOS
 ============================================================ */
 section[aria-labelledby="titulo-productos"] article,
-section[aria-labelledby="titulo-listado"] article {
+section[aria-labelledby="titulo-listado"] article,
+.productos-destacados article {
 animation: aparecer 0.5s ease-out both;
 }
 
-/* Delay escalonado para efecto cascada */
+.productos-destacados article:nth-child(2) { animation-delay: 0.05s; }
+.productos-destacados article:nth-child(3) { animation-delay: 0.10s; }
+.productos-destacados article:nth-child(4) { animation-delay: 0.15s; }
+.productos-destacados article:nth-child(5) { animation-delay: 0.20s; }
+.productos-destacados article:nth-child(6) { animation-delay: 0.25s; }
+.productos-destacados article:nth-child(7) { animation-delay: 0.30s; }
+.productos-destacados article:nth-child(8) { animation-delay: 0.35s; }
+.productos-destacados article:nth-child(9) { animation-delay: 0.40s; }
+
 section[aria-labelledby="titulo-productos"] article:nth-child(2) { animation-delay: 0.05s; }
 section[aria-labelledby="titulo-productos"] article:nth-child(3) { animation-delay: 0.10s; }
 section[aria-labelledby="titulo-productos"] article:nth-child(4) { animation-delay: 0.15s; }
@@ -242,7 +251,6 @@ border-radius: 12px;
 100% { transform: translateX(0%); }
 }
 
-/* Puntos indicadores del slider */
 .slider-dots {
 display: flex;
 justify-content: center;
@@ -289,7 +297,6 @@ transform: scale(1.1);
 filter: brightness(1.1);
 }
 
-/* Lightbox al hacer :target */
 .lightbox-target {
 display: none;
 position: fixed;
@@ -340,13 +347,11 @@ transition: opacity 0.2s;
 12. TRANSFORMACIONES VARIAS
 ============================================================ */
 
-/* Rotate en iconos de redes sociales */
 footer ul li a:hover .icono-social {
 transform: rotate(10deg) scale(1.2);
 transition: transform 0.3s ease;
 }
 
-/* Skew en etiqueta decorativa */
 .etiqueta-sesgo {
 display: inline-block;
 transform: skew(-8deg);
@@ -362,7 +367,6 @@ display: inline-block;
 transform: skew(8deg);
 }
 
-/* Scale en imágenes de categorías */
 section[aria-labelledby="titulo-categorias"] article a:hover img {
 transform: scale(1.15) rotate(-3deg);
 transition: transform 0.4s ease;
@@ -395,7 +399,7 @@ text-shadow: 0 1px 2px rgba(0,0,0,0.05);
 }
 
 /* ============================================================
-15. ANIMACIÓN CONTADOR REGRESIVO — (soporte visual)
+15. ANIMACIÓN CONTADOR REGRESIVO
 ============================================================ */
 .contador-badge {
 display: inline-flex;
@@ -469,7 +473,8 @@ to   { opacity: 1; }
 19. HOVER EN TARJETAS — transición completa
 ============================================================ */
 section[aria-labelledby="titulo-productos"] article,
-section[aria-labelledby="titulo-listado"] article {
+section[aria-labelledby="titulo-listado"] article,
+.productos-destacados article {
 transition:
     transform    0.3s ease,
     box-shadow   0.3s ease,
@@ -477,7 +482,8 @@ transition:
 }
 
 section[aria-labelledby="titulo-productos"] article figure img,
-section[aria-labelledby="titulo-listado"] article figure img {
+section[aria-labelledby="titulo-listado"] article figure img,
+.productos-destacados article figure img {
 transition: transform 0.5s ease;
 }
 
